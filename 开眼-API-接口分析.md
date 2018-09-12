@@ -40,6 +40,11 @@
 	- [搜索关键词](#tag1)
 	- [搜索首页](#tag2)
 	- [搜索更多](#tag3)
+
+- **视频详情**
+	- [视频播放页相关信息](#tag11)
+
+
 	
 ***
 
@@ -823,4 +828,15 @@
 				* `itemType`:item项类型
 				* `itemId`:子项Id
 				* `followed`:
-	
+
+
+### <h3 id="tag11">11.视频播放页相关信息</h3>
+* 精简后的Url: http://baobab.kaiyanapp.com/api/v4/video/related?id={videoId}
+
+* 参数分析：
+  * `video`：视频Id
+
+* 例：【官方】http://baobab.kaiyanapp.com/api/v4/video/related?id=123381
+
+* 响应实例：同 [5.栏目详情](#tag5)
+
